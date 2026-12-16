@@ -3,324 +3,277 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Финансовый учет для медицинских клиник - БемФин</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Финансовый учёт для медицинских клиник - БемФин</title>
+    <link rel="preload" href="fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ?v= меняем при каждой правке стилей и скрипта: nginx отдаёт их с кешем на 7 дней -->
+    <link rel="stylesheet" href="styles.css?v=20261216">
 </head>
 <body>
     <!-- HEADER/НАВИГАЦИЯ -->
     <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">БемФин</div>
-                <nav class="nav">
-                    <a href="#help">С чем могу помочь?</a>
-                        <a href="#about">Обо мне</a>
-                        <a href="#services">Услуги и цены</a>
-                        
-                    <a href="#benefits">Преимущества</a>
-                        <a href="#articles">Статьи и публикации</a>
-                    </nav>
-                    <a href="https://t.me/bemfin" class="btn btn-primary"> Связаться</a>
-                </div>
+        <div class="container header-content">
+            <a href="#top" class="logo">БемФин</a>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" hidden>Меню</button>
+            <nav class="nav" id="menu" aria-label="Разделы сайта">
+                <a href="#help">Чем помогу</a>
+                <a href="#about">Обо мне</a>
+                <a href="#services">Услуги и цены</a>
+                <a href="#articles">Статьи</a>
+                <a href="tel:+79608871005" class="header-phone">+7 (960) 887-10-05</a>
+            </nav>
         </div>
     </header>
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="top">
-        <div class="container">
-            <div class="hero-grid">
+    <main id="top">
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="container hero-grid">
                 <div class="hero-copy">
-                    <span class="hero-tag">Финансовый учет для медицинских клиник</span>
-                    <h1>Прибыльная клиника начинается с порядка в финансах</h1>
-                    <p>Помогаю собственникам клиник выстроить систему управленческого учета, видеть реальную прибыль бизнеса и принимать решения на основе цифр.</p>
-                    <a href="https://t.me/bemfin" class="btn btn-primary btn-large">Написать в Telegram</a>
+                    <h1>Прибыльная клиника начинается с&nbsp;порядка в&nbsp;финансах</h1>
+                    <p>Помогаю собственникам клиник выстроить управленческий учёт, видеть реальную прибыль и&nbsp;принимать решения на&nbsp;основе цифр.</p>
+                    <a href="https://t.me/bemfin" class="btn btn-light">Написать в Telegram</a>
+                    <p class="call">или позвонить: <a href="tel:+79608871005">+7 (960) 887-10-05</a></p>
                 </div>
-                <div class="hero-photo">
-                    <div class="photo-frame">
-                        <img src="photo_2.jpg" alt="Фото финансового специалиста" />
+                <img class="hero-photo" src="photo_2.jpg" width="1024" height="1024" alt="Финансовый специалист БемФин с планшетом в холле клиники">
+            </div>
+        </section>
+
+        <!-- FACTS SECTION -->
+        <section class="facts" id="facts" aria-label="Коротко об опыте">
+            <ul class="container facts-list">
+                <li><strong>12+ лет</strong> в финансах</li>
+                <li><strong>10+ клиник</strong> с внедрённым учётом</li>
+                <li><strong>8+ лет</strong> в ГК Лукойл</li>
+                <li><strong>2 высших</strong> программист и экономист</li>
+            </ul>
+        </section>
+
+        <!-- HELP SECTION -->
+        <section class="help" id="help">
+            <div class="container">
+                <h2>С чем могу помочь</h2>
+                <div class="rows">
+                    <div class="row">
+                        <h3>Нет понимания, куда уходят деньги?</h3>
+                        <p>Настрою отчёт ДДС, платёжный календарь и&nbsp;контроль кассовых остатков.</p>
+                    </div>
+                    <div class="row">
+                        <h3>Сбор цифр занимает много времени?</h3>
+                        <p>Собираю данные автоматически и&nbsp;избавляю вас от&nbsp;ручной подготовки отчётов.</p>
+                    </div>
+                    <div class="row">
+                        <h3>Есть ли прибыль у клиники?</h3>
+                        <p>Увидим прибыль по&nbsp;врачам, направлениям, услугам, скидкам и&nbsp;акциям.</p>
+                    </div>
+                    <div class="row">
+                        <h3>Низкая мотивация сотрудников?</h3>
+                        <p>Настрою KPI персонала: понятные метрики и&nbsp;система ответственности.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- HELP SECTION -->
-    <section class="help" id="help">
-        <div class="container">
-            <h2>С чем могу вам помочь</h2>
-            <p class="section-subtitle">Автоматизация учета, отчеты и прозрачный контроль финансов клиники.</p>
-            <div class="help-grid">
-                <div class="help-card">
-                    <h3>Нет понимания, куда уходят деньги?</h3>
-                    <p><strong>Упорядочим движение денег.</strong> Настрою отчет ДДС, платежный календарь и контроль кассовых остатков.</p>
-                </div>
-                <div class="help-card">
-                    <h3>Сбор цифр занимает много времени?</h3>
-                    <p><strong>Автоматизируем учет.</strong> Собираю данные автоматически и избавляю вас от ручной подготовки отчетов.</p>
-                </div>
-                <div class="help-card">
-                    <h3>Есть ли прибыль у клиники?</h3>
-                    <p><strong>Выстроим отчетность.</strong>  Увидем прибыль по врачам, направлениям, услугам, скидкам и акциям.</p>
-                </div>
-                <div class="help-card">
-                    <h3>Низкая мотивация сотрудников?</h3>
-                    <p><strong>Помогаю настроить KPI персонала.</strong> Внедрим понятные метрики и систему ответственности.</p>
-                </div>
+        <!-- PROCESS SECTION -->
+        <section class="process" id="process">
+            <div class="container">
+                <h2>Как проходит работа</h2>
+                <ol class="steps">
+                    <li>
+                        <h3>Диагностика</h3>
+                        <p>Проверяю финансовую систему, отчётность и&nbsp;точки контроля.</p>
+                    </li>
+                    <li>
+                        <h3>План внедрения</h3>
+                        <p>Составляем поэтапный план, согласуем задачи, сроки и&nbsp;ответственных.</p>
+                    </li>
+                    <li>
+                        <h3>Внедрение</h3>
+                        <p>Встречи 1–2 раза в&nbsp;неделю, чтобы налаживать процессы и&nbsp;проверять результат.</p>
+                    </li>
+                    <li>
+                        <h3>Результат</h3>
+                        <p>Делаем презентацию итогов работы, показываем улучшения и&nbsp;закрепляем новый порядок.</p>
+                    </li>
+                </ol>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- PROCESS SECTION -->
-    <section class="process" id="process">
-        <div class="container">
-            <h2>Как проходит работа?</h2>
-            <div class="process-steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <h3>Диагностика</h3>
-                    <p>Проверяю финансовую систему, отчетность и точки контроля.</p>
-                </div>
-                <div class="step-arrow">→</div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <h3>План внедрения</h3>
-                    <p>Составляем этапный план, согласуем задачи, сроки и ответственных.</p>
-                </div>
-                <div class="step-arrow">→</div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <h3>Внедрение</h3>
-                    <p>Встречи 1-2 раза в неделю, чтобы налаживать процессы и проверять результат.</p>
-                </div>
-                <div class="step-arrow">→</div>
-                <div class="step">
-                    <div class="step-number">4</div>
-                    <h3>Результат</h3>
-                    <p>Делаем презентацию итогов работы, показываем улучшения и закрепляем новый порядок.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section class="about" id="about">
-        <div class="container">
-            <h2>Обо мне</h2>
-            <p class="section-subtitle">Я помогаю собственникам клиник навести порядок в финансах и принимать решения на основе реальных данных.</p>
-            <div class="about-grid">
-                <div class="about-photo">
-                    <div class="photo-frame">
-                        <img src="photo_1.jpg" alt="Фото финансового специалиста" />
-                    </div>
-                </div>
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <div class="container about-grid">
+                <img class="about-photo" src="photo_1.jpg" width="1024" height="1024" loading="lazy" alt="Портрет финансового специалиста БемФин">
                 <div class="about-text">
-                    <p>Работаю с клиниками и стоматологиями: выстраиваю управленческую отчетность, анализирую финансовый результат, внедряю порядок в учет. Первое высшее образование программиста помогает быстро разбираться в программах, таблицах и автоматизации.</p>
-                    <ul class="about-list">
-                        <li>💼 Опыт в финансах более 12 лет.</li>
-                        <li>🎓 2 высших образования: техническое (математик-программист) и экономическое.</li>
-                        <li>🏢 Более 8 лет работы в ГК Лукойл (экономический и налоговые отделы).</li>
-                        <li>📊 Специалист по Google-таблицам.</li>
-                        <li>📌 Более 3 лет финансовый директор для малого бизнеса на аутсорсе.</li>
+                    <h2>Обо мне</h2>
+                    <p>Работаю с&nbsp;клиниками и&nbsp;стоматологиями: выстраиваю управленческую отчётность, анализирую финансовый результат, внедряю порядок в&nbsp;учёт. Первое высшее образование программиста помогает быстро разбираться в&nbsp;программах, таблицах и&nbsp;автоматизации.</p>
+                    <ul class="lines">
+                        <li>Опыт в финансах более 12&nbsp;лет</li>
+                        <li>2 высших образования: техническое (математик-программист) и&nbsp;экономическое</li>
+                        <li>Более 8&nbsp;лет работы в&nbsp;ГК Лукойл (экономический и&nbsp;налоговый отделы)</li>
+                        <li>Более 3&nbsp;лет финансовый директор для малого бизнеса на&nbsp;аутсорсе</li>
+                        <li>Специалист по Google-таблицам</li>
                     </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- PRICING SECTION -->
-    <section class="pricing" id="services">
-        <div class="container">
-            <h2>Услуги и цены</h2>
-            <p class="section-subtitle">Вместе выберем тариф под текущую задачу и уровень автоматизации.</p>
-            <div class="pricing-grid">
-                <div class="pricing-card">
-                    <h3><span class="pricing-inline-icon">🚀</span> ФинУчет старт</h3>
-                    <div class="pricing-description">
-                        <p>Отчет ДДС (Движение Денежных Средств) и платежный календарь.</p>
-                        <p class="pricing-duration">Срок: 30 дней</p>
-                    </div>
-                    <div class="pricing-divider"></div>
-                    <div class="pricing-results">
-                        <p class="pricing-results-title">Результат:</p>
-                        <ul>
-                            <li>Понимаете, сколько денег реально приходит и уходит по дням/неделям</li>
-                            <li>Имеете платежный календарь на 4–8 недель с приоритизацией</li>
-                            <li>Внедрен регламент: инициатор, согласование, лимиты, запреты</li>
-                            <li>Короткий отчет: остатки, поступления, платежи, риски кассового разрыва</li>
+        <!-- PRICING SECTION -->
+        <section class="pricing" id="services">
+            <div class="container">
+                <h2>Услуги и цены</h2>
+                <p class="section-subtitle">Вместе выберем тариф под текущую задачу и&nbsp;уровень автоматизации.</p>
+                <div class="plans">
+                    <article class="plan">
+                        <h3>Финучёт Старт</h3>
+                        <p class="plan-about">Отчёт ДДС (движение денежных средств) и&nbsp;платёжный календарь.</p>
+                        <p class="plan-term">Срок: 30 дней</p>
+                        <ul class="checks">
+                            <li>Понимаете, сколько денег реально приходит и&nbsp;уходит по&nbsp;дням и&nbsp;неделям</li>
+                            <li>Имеете платёжный календарь <span class="nowrap">на 4–8 недель</span> с&nbsp;приоритизацией</li>
+                            <li>Внедрён регламент: инициатор, согласование, лимиты, запреты</li>
+                            <li>Короткий отчёт: остатки, поступления, платежи, риски кассового разрыва</li>
                         </ul>
-                    </div>
-                </div>
-                <div class="pricing-card">
-                    <h3><span class="pricing-inline-icon">💎</span> Финучет Управление</h3>
-                    <div class="pricing-description">
-                        <p>Внедрение и автоматизация отчетов ДДС (Движение Денежных Средств) и отчета ПиУ (Прибыля и Убытки).</p>
-                        <p class="pricing-duration">Срок: 60–90 дней</p>
-                    </div>
-                    <div class="pricing-divider"></div>
-                    <div class="pricing-results">
-                        <p class="pricing-results-title">Результат:</p>
-                        <ul>
-                            <li>Ежемесячные управленческие отчеты: ДДС, ОПиУ</li>
-                            <li>Понимаете прибыль по врачам, направлениям, услугам, скидкам и акциям</li>
-                            <li>Стандарт закрытия месяца: сверки и регламент закрытия</li>
+                        <a href="https://t.me/bemfin" class="btn btn-outline">Узнать стоимость</a>
+                    </article>
+                    <article class="plan">
+                        <h3>Финучёт Управление</h3>
+                        <p class="plan-about">Внедрение и&nbsp;автоматизация отчётов ДДС и&nbsp;ОПиУ (отчёт о&nbsp;прибылях и&nbsp;убытках).</p>
+                        <p class="plan-term">Срок: 60–90 дней</p>
+                        <ul class="checks">
+                            <li>Ежемесячные управленческие отчёты: ДДС, ОПиУ</li>
+                            <li>Понимаете прибыль по&nbsp;врачам, направлениям, услугам, скидкам и&nbsp;акциям</li>
+                            <li>Стандарт закрытия месяца: сверки и&nbsp;регламент закрытия</li>
                             <li>Выявление потерь маржи: материалы, лаборатория, скидки, переделки, простои кресел</li>
                         </ul>
-                    </div>
-                </div>
-                <div class="pricing-card">
-                    <h3><span class="pricing-inline-icon">🛡️</span> Сопровождение</h3>
-                    <div class="pricing-description">
-                        <p>Ежемесячный контроль, поддержка и презентация отчетности.</p>
-                        <p class="pricing-duration">Стоимость: от 50 тыс./мес.</p>
-                    </div>
-                    <div class="pricing-divider"></div>
-                    <div class="pricing-results">
-                        <p class="pricing-results-title">Результат:</p>
-                        <ul>
-                            <li>Комплект отчетности: ДДС, ОПиУ, баланс, KPI</li>
-                            <li>Уверенность, что данные сверены и остатки корректны</li>
-                            <li>Отклонения план‑факт по выручке, расходам и прибыли на презентации</li>
+                        <a href="https://t.me/bemfin" class="btn btn-outline">Узнать стоимость</a>
+                    </article>
+                    <article class="plan">
+                        <h3>Сопровождение</h3>
+                        <p class="plan-about">Ежемесячный контроль, поддержка и&nbsp;презентация отчётности.</p>
+                        <p class="plan-term">от 50 тыс. ₽/мес.</p>
+                        <ul class="checks">
+                            <li>Комплект отчётности: ДДС, ОПиУ, баланс, KPI</li>
+                            <li>Уверенность, что данные сверены и&nbsp;остатки корректны</li>
+                            <li>Отклонения план-факт по&nbsp;выручке, расходам и&nbsp;прибыли на&nbsp;презентации</li>
                             <li>Рекомендации для следующих периодов</li>
                         </ul>
-                    </div>
+                        <a href="https://t.me/bemfin" class="btn btn-outline">Обсудить условия</a>
+                    </article>
                 </div>
-            </div>
-            <div class="pricing-note-card">
-                <div class="pricing-note-icon">📈</div>
-                <div>
-                    <h3>Дополнительно помогу внедрить отчетность для управляющего и отдела маркетинга</h3>
-                    <div class="pricing-note-divider"></div>
-                    <ul class="feature-list">
-                        <li>Нереализованный потенциал по выручке</li>
+                <div class="extra">
+                    <h3>Дополнительно помогу внедрить отчётность для управляющего и&nbsp;отдела маркетинга</h3>
+                    <ul class="checks">
+                        <li>Нереализованный потенциал по&nbsp;выручке</li>
                         <li>Окупаемость каналов продаж</li>
                         <li>Эффективность маркетинговых кампаний</li>
                         <li>Стоимость привлечения пациента</li>
-                        <li>Динамику среднего чека и конверсий</li>
+                        <li>Динамика среднего чека и&nbsp;конверсий</li>
                     </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- TOOLS SECTION -->
-    <section class="tools" id="tools">
-        <div class="container">
-            <h2>Работаю с программами</h2>
-            <p class="section-subtitle">Использую сервисы для управления, аналитики и контроля денег.</p>
-            <div class="tools-grid">
-                <div class="tool-card image">
-                    <div class="tool-icon"><img src="PF.webp" alt="ПланФакт" /></div>
-                    <h3>ПланФакт</h3>
-                </div>
-                <div class="tool-card image">
-                    <div class="tool-icon"><img src="FT.webp" alt="Финтабло" /></div>
-                    <h3>Финтабло</h3>
-                </div>
-                <div class="tool-card image">
-                    <div class="tool-icon"><img src="GT.webp" alt="Google Таблицы" /></div>
-                    <h3>Google Таблицы</h3>
-                </div>
-                <div class="tool-card image">
-                    <div class="tool-icon"><img src="ID.webp" alt="IDENT" /></div>
-                    <h3>IDENT</h3>
+        <!-- TOOLS SECTION -->
+        <section class="tools" id="tools">
+            <div class="container tools-grid">
+                <h2>Работаю с программами</h2>
+                <ul class="tools-list">
+                    <li><img src="PF.webp" width="320" height="320" loading="lazy" alt=""> ПланФакт</li>
+                    <li><img src="FT.webp" width="320" height="320" loading="lazy" alt=""> Финтабло</li>
+                    <li><img src="GT.webp" width="234" height="320" loading="lazy" alt=""> Google Таблицы</li>
+                    <li><img src="ID.webp" width="400" height="126" loading="lazy" alt=""> IDENT</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- BENEFITS SECTION -->
+        <section class="benefits" id="benefits">
+            <div class="container">
+                <h2>Преимущества работы со мной</h2>
+                <div class="benefits-grid">
+                    <div>
+                        <h3>Понимание любых МИС и программ</h3>
+                        <p>Первое высшее — программист, легко работаю с&nbsp;любыми вашими программами и&nbsp;таблицами.</p>
+                    </div>
+                    <div>
+                        <h3>Глубокие знания в медицинской нише</h3>
+                        <p>Внедрение учёта и&nbsp;расчёты в&nbsp;более чем 10&nbsp;клиниках, адаптирую решения под специфику медицины.</p>
+                    </div>
+                    <div>
+                        <h3>Знание смежных бизнес-процессов</h3>
+                        <p>Метрики администраторов и&nbsp;кураторов, описание бизнес-процессов, оргструктуры, маркетинговых показателей.</p>
+                    </div>
+                    <div>
+                        <h3>Прозрачная отчётность</h3>
+                        <p>Еженедельные и&nbsp;ежемесячные отчёты по&nbsp;проделанной работе.</p>
+                    </div>
+                    <div>
+                        <h3>Специалист Google-таблиц</h3>
+                        <p>Внедряю аналитику, строю таблицы без привлечения сторонних специалистов, использую скрипты и&nbsp;ИИ-навыки в&nbsp;работе.</p>
+                    </div>
+                    <div>
+                        <h3>Индивидуальный подход</h3>
+                        <p>Подбираю программу учёта и&nbsp;адаптирую под ваш бизнес.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- BENEFITS SECTION -->
-    <section class="benefits" id="benefits">
-        <div class="container">
-            <h2>Преимущества работы со мной</h2>
-            <p class="section-subtitle">Фокус на бизнесе клиники, автоматизации и понятном учете.</p>
-            <div class="benefits-grid benefits-list">
-                <div class="benefit-item">
-                    <h3>Понимание любых МИС и программ</h3>
-                    <p>Первое высшее - программист, легко работаю с любыми вашими программами и таблицами.</p>
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <h2>Остались вопросы?</h2>
+                    <p>Напишите в&nbsp;Telegram, чтобы обсудить задачи вашей клиники и&nbsp;получить рекомендации по&nbsp;финансовому учёту.</p>
                 </div>
-                <div class="benefit-item">
-                    <h3>Глубокие знания в медицинской нише</h3>
-                    <p>Внедрение учета и расчеты в более чем 10 клиник, адаптирую решения под специфику медицины.</p>
-                </div>
-                <div class="benefit-item">
-                    <h3>Знание смежных бизнес-процессов</h3>
-                    <p>Метрики администраторов, кураторов, описание бизнес-процессов, оргструктуры, маркетинговых показателей.</p>
-                </div>
-                <div class="benefit-item">
-                    <h3>Предоставление прозрачной отчетности</h3>
-                    <p>Еженедельные и ежемесячные отчеты по проделанной работе.</p>
-                </div>
-                <div class="benefit-item">
-                    <h3>Специалист Google-таблиц</h3>
-                    <p>Внедряю аналитику, строю таблицы без привлечения сторонних специалистов, использую скрипты и ИИ-навыки в работе.</p>
-                </div>
-                <div class="benefit-item">
-                    <h3>Индивидуальный подход</h3>
-                    <p>Подбираю программу учета и адаптирую под ваш бизнес.</p>
+                <div>
+                    <a href="https://t.me/bemfin" class="btn btn-light">Написать в Telegram</a>
+                    <p class="call">или позвонить: <a href="tel:+79608871005">+7 (960) 887-10-05</a></p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2>Остались вопросы?</h2>
-            <p class="section-subtitle">Напишите в Telegram, чтобы обсудить задачи вашей клиники и получить рекомендации по финансовому учету.</p>
-            <a href="https://t.me/bemfin" class="btn btn-primary btn-large"> Написать в Telegram</a>
-        </div>
-    </section>
-
-    <!-- ARTICLES SECTION -->
-    <section class="articles" id="articles">
-        <div class="container">
-            <h2>Статьи и публикации</h2>
-            <p class="section-subtitle">Полезные материалы по финансовому учету, управлению клиникой и автоматизации.</p>
-            <div class="article-list">
-                <div class="article-item">
-                    <h3>Финансовые тренды частных клиник</h3>
-                    <p>Как меняется учет, экономика и подходы к управлению клиникой с 2026 года.</p>
-                    <a class="article-link" href="https://companies.rbc.ru/news/oQX59o5sTP/finansovyie-trendyi-chastnyih-klinik-v-2026-godu/" target="_blank" rel="noopener">Читать далее</a>
-                </div>
-                <div class="article-item">
-                    <h3>Чек или поток: что увеличит прибыль медицинской клиники</h3>
-                    <p>Разбираем две стратегии, критерии, когда лучше применить каждую из стратегий.</p>
-                    <a class="article-link" href="https://companies.rbc.ru/news/xIIiKmM7oq/chek-ili-potok-chto-uvelichit-pribyil-meditsinskoj-kliniki/" target="_blank" rel="noopener">Читать далее</a>
-                </div>
-                <div class="article-item">
-                    <h3>Как выбрать программу финансового учета для стоматологии</h3>
-                    <p>На что обратить внимание при выборе сервиса перед постановкой финансового учета.</p>
-                    <a class="article-link" href="https://vc.ru/money/1800952-kakuyu-programmu-finansovogo-ucheta-vybrat-dlya-stomatologicheskoi-kliniki" target="_blank" rel="noopener">Читать далее</a>
+        <!-- ARTICLES SECTION -->
+        <section class="articles" id="articles">
+            <div class="container">
+                <h2>Статьи и публикации</h2>
+                <div class="rows">
+                    <div class="row">
+                        <h3><a href="https://companies.rbc.ru/news/oQX59o5sTP/finansovyie-trendyi-chastnyih-klinik-v-2026-godu/" target="_blank" rel="noopener">Финансовые тренды частных клиник</a></h3>
+                        <p>Как меняется учёт, экономика и&nbsp;подходы к&nbsp;управлению клиникой с&nbsp;2026&nbsp;года. <span class="source">РБК Компании</span></p>
+                    </div>
+                    <div class="row">
+                        <h3><a href="https://companies.rbc.ru/news/xIIiKmM7oq/chek-ili-potok-chto-uvelichit-pribyil-meditsinskoj-kliniki/" target="_blank" rel="noopener">Чек или поток: что увеличит прибыль медицинской клиники</a></h3>
+                        <p>Разбираем две стратегии и&nbsp;критерии, когда лучше применить каждую из&nbsp;них. <span class="source">РБК Компании</span></p>
+                    </div>
+                    <div class="row">
+                        <h3><a href="https://vc.ru/money/1800952-kakuyu-programmu-finansovogo-ucheta-vybrat-dlya-stomatologicheskoi-kliniki" target="_blank" rel="noopener">Как выбрать программу финансового учёта для стоматологии</a></h3>
+                        <p>На&nbsp;что обратить внимание при выборе сервиса перед постановкой финансового учёта. <span class="source">vc.ru</span></p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-col">
-                    <h4>БемФин</h4>
-                    <p>Финансовый учет для медицинского бизнеса</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Контакты</h4>
-                    <p>📞 +7 (960) 887-10-05</p>
-                    <p>📧 @bemfin</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Ссылки</h4>
-                    <p><a href="#help">С чем могу помочь</a></p>
-                    <p><a href="#about">Обо мне</a></p>
-                    <p><a href="#services">Услуги и цены</a></p>
-                </div>
-            </div>
-            <div class="footer-bottom">
+        <div class="container footer-content">
+            <div>
+                <p class="logo">БемФин</p>
+                <p>Финансовый учёт для медицинского бизнеса</p>
                 <p>&copy; 2026 БемФин. Все права защищены.</p>
+            </div>
+            <div>
+                <p><a href="tel:+79608871005">+7 (960) 887-10-05</a></p>
+                <p><a href="https://t.me/bemfin">Telegram: @bemfin</a></p>
+            </div>
+            <div>
+                <p><a href="#help">Чем помогу</a></p>
+                <p><a href="#about">Обо мне</a></p>
+                <p><a href="#services">Услуги и цены</a></p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261216"></script>
 </body>
 </html>
