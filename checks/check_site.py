@@ -50,6 +50,16 @@ def main():
         if a not in ids:
             errors.append(f'index.html: ссылка на #{a}, а такого id нет')
 
+    # Адреса нашего сайта (превью, карта сайта) и пути от корня в 404.html ведут на реальные файлы
+    for name in ('index.html', '404.html', 'robots.txt', 'sitemap.xml'):
+        text = (ROOT / name).read_text(encoding='utf-8')
+        own = re.findall(r'https://bemfin\.ru/([^"<\s]*)', text)
+        own += re.findall(r'(?:href|src)="/([^"/][^"]*)"', text)
+        for ref in own:
+            ref = ref.split('?')[0].split('#')[0]
+            if ref and not (ROOT / ref).exists():
+                errors.append(f'{name}: нет файла "{ref}"')
+
     js = (ROOT / 'script.js').read_text(encoding='utf-8')
     for m in re.finditer(r'getElementById\(\s*[\'"]([^\'"]+)', js):
         if m.group(1) not in ids:

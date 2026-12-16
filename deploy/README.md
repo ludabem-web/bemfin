@@ -11,5 +11,6 @@
 ## Где что
 - **Сервер:** файлы сайта лежат в `/srv/www/bemfin.ru`, их отдаёт Nginx на хосте, HTTPS от Let's Encrypt.
 - **`deploy/nginx-bemfin.ru.conf`:** конфиг Nginx для `bemfin.ru` и `www.bemfin.ru`. На сервере это `/etc/nginx/sites-available/bemfin.ru`, строки `# managed by Certbot` дописал certbot.
+  `make deploy` конфиг не трогает: поправил — скопируй на сервер, затем `sudo nginx -t && sudo systemctl reload nginx`.
 - **Доступ:** SSH-ключ `~/.ssh/bemfin_ed25519` (учётка `claude`), GitHub по ключу `~/.ssh/github_ed25519`.
 - **Сервер в целом** (учётки, защита, сертификаты, другие приложения): `../it-infrastructure/README.md`.
